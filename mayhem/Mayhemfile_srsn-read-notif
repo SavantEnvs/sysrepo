@@ -1,0 +1,11 @@
+project: savantenvs/sysrepo
+target: srsn-read-notif
+
+cmds:
+  - cmd: /mayhem/fuzz_srsn_read_notif
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/srsn-read-notif/testsuite

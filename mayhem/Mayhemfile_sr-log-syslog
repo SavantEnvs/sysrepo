@@ -1,0 +1,7 @@
+project: savantenvs/sysrepo
+target: sr-log-syslog
+
+cmds:
+  - cmd: /mayhem/fuzz_sr_log_syslog
+    libfuzzer: true
+    timeout: 5
