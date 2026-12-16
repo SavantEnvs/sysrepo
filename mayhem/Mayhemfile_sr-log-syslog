@@ -1,0 +1,11 @@
+project: savantenvs/sysrepo
+target: sr-log-syslog
+
+cmds:
+  - cmd: /mayhem/fuzz_sr_log_syslog
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sr-log-syslog/testsuite

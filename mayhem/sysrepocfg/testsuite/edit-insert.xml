@@ -1,0 +1,1 @@
+<l1 xmlns="urn:test" xmlns:yang="urn:ietf:params:xml:ns:yang:1" yang:insert="first"><k>key3</k><v>3</v></l1><ll1 xmlns="urn:test" xmlns:yang="urn:ietf:params:xml:ns:yang:1" yang:insert="after" yang:value="-1">-2</ll1>

@@ -1,0 +1,11 @@
+project: savantenvs/sysrepo
+target: sr-xpath
+
+cmds:
+  - cmd: /mayhem/fuzz_sr_xpath
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sr-xpath/testsuite
